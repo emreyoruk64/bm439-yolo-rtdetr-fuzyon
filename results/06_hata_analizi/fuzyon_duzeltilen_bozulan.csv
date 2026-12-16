@@ -1,0 +1,7 @@
+füzyon,karşılaştırılan,düzeltilen,bozulan,net kazanç (nesne),düzeltilen küçük,net_car,net_truck,net_pedestrian,net_biker,net_trafficLight
+Füzyon: NMS,RT-DETR-L (tek),595,56,539,448,333,51,57,6,92
+Füzyon: NMS,YOLOv8s (tek),933,576,357,560,130,32,49,38,108
+Füzyon: EnYuksekGuven,RT-DETR-L (tek),223,6,217,168,106,32,13,0,66
+Füzyon: EnYuksekGuven,YOLOv8s (tek),832,797,35,490,-97,13,5,32,82
+Füzyon: WBF,RT-DETR-L (tek),714,159,555,524,337,51,59,4,104
+Füzyon: WBF,YOLOv8s (tek),868,495,373,517,134,32,51,36,120

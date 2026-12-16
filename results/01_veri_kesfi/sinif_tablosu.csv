@@ -1,0 +1,12 @@
+class_name,kutu_sayisi,kutu_orani_%,gorundugu_goruntu
+biker,3728,1.9,2408
+car,128798,65.75,25924
+pedestrian,21612,11.03,7070
+trafficLight,5136,2.62,3198
+trafficLight-Green,10930,5.58,3972
+trafficLight-GreenLeft,620,0.32,424
+trafficLight-Red,13740,7.01,5324
+trafficLight-RedLeft,3502,1.79,2616
+trafficLight-Yellow,544,0.28,248
+trafficLight-YellowLeft,28,0.01,26
+truck,7246,3.7,5058

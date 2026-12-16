@@ -1,0 +1,9 @@
+# 05_fuzyon.ipynb — tahmin ve füzyon ayarları
+tahmin: {conf_min: 0.001, yolo_nms_iou: 0.7, max_det: 300, imgsz: 640}
+dogrulama_taramasi:
+  stratejiler: [NMS, EnYuksekGuven, WBF]
+  iou_esikleri: [0.50, 0.55, 0.60, 0.65, 0.70, 0.75]
+  wbf_guven_turu: [avg, max]
+  secim_olcutu: dogrulama mAP50-95
+  guven_esigi_araligi: [0.05, 0.90]    # her sistem için doğrulama F1'ini en büyükleyen
+# Doğrulamada seçilip testten önce dondurulan değerler: fuzyon_dondurulmus_secimler.json

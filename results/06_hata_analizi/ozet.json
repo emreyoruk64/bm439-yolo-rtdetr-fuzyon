@@ -1,0 +1,522 @@
+{
+ "analiz_sistemi": "Füzyon: EnYuksekGuven",
+ "esik": 0.6,
+ "tutarlilik_kontrolu": [
+  {
+   "sistem": "YOLOv8s (tek)",
+   "mAP50 (bu araç)": 0.5454,
+   "mAP50 (05, pycocotools)": 0.5454,
+   "mAP50-95 (bu araç)": 0.2838,
+   "mAP50-95 (05)": 0.2838,
+   "FN (bu araç)": 5068,
+   "FN (05)": 5068
+  },
+  {
+   "sistem": "RT-DETR-L (tek)",
+   "mAP50 (bu araç)": 0.6152,
+   "mAP50 (05, pycocotools)": 0.6152,
+   "mAP50-95 (bu araç)": 0.3255,
+   "mAP50-95 (05)": 0.3255,
+   "FN (bu araç)": 5250,
+   "FN (05)": 5250
+  },
+  {
+   "sistem": "Füzyon: NMS",
+   "mAP50 (bu araç)": 0.6102,
+   "mAP50 (05, pycocotools)": 0.6102,
+   "mAP50-95 (bu araç)": 0.3226,
+   "mAP50-95 (05)": 0.3225,
+   "FN (bu araç)": 4711,
+   "FN (05)": 4711
+  },
+  {
+   "sistem": "Füzyon: EnYuksekGuven",
+   "mAP50 (bu araç)": 0.6258,
+   "mAP50 (05, pycocotools)": 0.6258,
+   "mAP50-95 (bu araç)": 0.3335,
+   "mAP50-95 (05)": 0.3335,
+   "FN (bu araç)": 5033,
+   "FN (05)": 5033
+  },
+  {
+   "sistem": "Füzyon: WBF",
+   "mAP50 (bu araç)": 0.6099,
+   "mAP50 (05, pycocotools)": 0.6099,
+   "mAP50-95 (bu araç)": 0.3264,
+   "mAP50-95 (05)": 0.3264,
+   "FN (bu araç)": 4695,
+   "FN (05)": 4695
+  },
+  {
+   "sistem": "Ablation: YOLO+YOLO (EnYuksekGuven)",
+   "mAP50 (bu araç)": 0.5819,
+   "mAP50 (05, pycocotools)": 0.5819,
+   "mAP50-95 (bu araç)": 0.3038,
+   "mAP50-95 (05)": 0.3038,
+   "FN (bu araç)": 4830,
+   "FN (05)": 4830
+  }
+ ],
+ "bootstrap_B": 300,
+ "test_blok_sayisi": 13,
+ "guven_araliklari": [
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  RT-DETR-L (tek)",
+   "metrik": "mAP50",
+   "fark (tam test)": 0.0107,
+   "%95 GA alt": 0.0076,
+   "%95 GA üst": 0.0134,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  RT-DETR-L (tek)",
+   "metrik": "mAP50-95",
+   "fark (tam test)": 0.008,
+   "%95 GA alt": 0.0064,
+   "%95 GA üst": 0.0096,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  RT-DETR-L (tek)",
+   "metrik": "FN",
+   "fark (tam test)": -217.0,
+   "%95 GA alt": -249.525,
+   "%95 GA üst": -184.475,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: WBF  −  RT-DETR-L (tek)",
+   "metrik": "mAP50",
+   "fark (tam test)": -0.0052,
+   "%95 GA alt": -0.0107,
+   "%95 GA üst": 0.0004,
+   "sonuç": "anlamlı değil"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: WBF  −  RT-DETR-L (tek)",
+   "metrik": "mAP50-95",
+   "fark (tam test)": 0.0009,
+   "%95 GA alt": -0.0021,
+   "%95 GA üst": 0.0038,
+   "sonuç": "anlamlı değil"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: WBF  −  RT-DETR-L (tek)",
+   "metrik": "FN",
+   "fark (tam test)": -555.0,
+   "%95 GA alt": -613.05,
+   "%95 GA üst": -492.475,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: NMS  −  RT-DETR-L (tek)",
+   "metrik": "mAP50",
+   "fark (tam test)": -0.005,
+   "%95 GA alt": -0.0097,
+   "%95 GA üst": 0.0004,
+   "sonuç": "anlamlı değil"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: NMS  −  RT-DETR-L (tek)",
+   "metrik": "mAP50-95",
+   "fark (tam test)": -0.003,
+   "%95 GA alt": -0.0053,
+   "%95 GA üst": -0.0001,
+   "sonuç": "anlamlı kötüleşme"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: NMS  −  RT-DETR-L (tek)",
+   "metrik": "FN",
+   "fark (tam test)": -539.0,
+   "%95 GA alt": -596.525,
+   "%95 GA üst": -477.375,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  YOLOv8s (tek)",
+   "metrik": "mAP50",
+   "fark (tam test)": 0.0804,
+   "%95 GA alt": 0.0663,
+   "%95 GA üst": 0.0955,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  YOLOv8s (tek)",
+   "metrik": "mAP50-95",
+   "fark (tam test)": 0.0497,
+   "%95 GA alt": 0.0435,
+   "%95 GA üst": 0.0573,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  YOLOv8s (tek)",
+   "metrik": "FN",
+   "fark (tam test)": -35.0,
+   "%95 GA alt": -112.625,
+   "%95 GA üst": 40.625,
+   "sonuç": "anlamlı değil"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven)",
+   "metrik": "mAP50",
+   "fark (tam test)": 0.0439,
+   "%95 GA alt": 0.0313,
+   "%95 GA üst": 0.0541,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven)",
+   "metrik": "mAP50-95",
+   "fark (tam test)": 0.0297,
+   "%95 GA alt": 0.0237,
+   "%95 GA üst": 0.0353,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "görüntü",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven)",
+   "metrik": "FN",
+   "fark (tam test)": 203.0,
+   "%95 GA alt": 127.475,
+   "%95 GA üst": 277.525,
+   "sonuç": "anlamlı kötüleşme"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  RT-DETR-L (tek)",
+   "metrik": "mAP50",
+   "fark (tam test)": 0.0107,
+   "%95 GA alt": 0.0027,
+   "%95 GA üst": 0.0156,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  RT-DETR-L (tek)",
+   "metrik": "mAP50-95",
+   "fark (tam test)": 0.008,
+   "%95 GA alt": 0.0025,
+   "%95 GA üst": 0.0113,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  RT-DETR-L (tek)",
+   "metrik": "FN",
+   "fark (tam test)": -217.0,
+   "%95 GA alt": -381.0,
+   "%95 GA üst": -90.475,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: WBF  −  RT-DETR-L (tek)",
+   "metrik": "mAP50",
+   "fark (tam test)": -0.0052,
+   "%95 GA alt": -0.0183,
+   "%95 GA üst": 0.0089,
+   "sonuç": "anlamlı değil"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: WBF  −  RT-DETR-L (tek)",
+   "metrik": "mAP50-95",
+   "fark (tam test)": 0.0009,
+   "%95 GA alt": -0.0055,
+   "%95 GA üst": 0.0068,
+   "sonuç": "anlamlı değil"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: WBF  −  RT-DETR-L (tek)",
+   "metrik": "FN",
+   "fark (tam test)": -555.0,
+   "%95 GA alt": -850.775,
+   "%95 GA üst": -238.95,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: NMS  −  RT-DETR-L (tek)",
+   "metrik": "mAP50",
+   "fark (tam test)": -0.005,
+   "%95 GA alt": -0.0176,
+   "%95 GA üst": 0.0082,
+   "sonuç": "anlamlı değil"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: NMS  −  RT-DETR-L (tek)",
+   "metrik": "mAP50-95",
+   "fark (tam test)": -0.003,
+   "%95 GA alt": -0.0077,
+   "%95 GA üst": 0.0017,
+   "sonuç": "anlamlı değil"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: NMS  −  RT-DETR-L (tek)",
+   "metrik": "FN",
+   "fark (tam test)": -539.0,
+   "%95 GA alt": -811.25,
+   "%95 GA üst": -237.325,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  YOLOv8s (tek)",
+   "metrik": "mAP50",
+   "fark (tam test)": 0.0804,
+   "%95 GA alt": 0.0562,
+   "%95 GA üst": 0.1057,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  YOLOv8s (tek)",
+   "metrik": "mAP50-95",
+   "fark (tam test)": 0.0497,
+   "%95 GA alt": 0.0334,
+   "%95 GA üst": 0.064,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  YOLOv8s (tek)",
+   "metrik": "FN",
+   "fark (tam test)": -35.0,
+   "%95 GA alt": -192.05,
+   "%95 GA üst": 152.525,
+   "sonuç": "anlamlı değil"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven)",
+   "metrik": "mAP50",
+   "fark (tam test)": 0.0439,
+   "%95 GA alt": 0.027,
+   "%95 GA üst": 0.0691,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven)",
+   "metrik": "mAP50-95",
+   "fark (tam test)": 0.0297,
+   "%95 GA alt": 0.0202,
+   "%95 GA üst": 0.0434,
+   "sonuç": "anlamlı iyileşme"
+  },
+  {
+   "bootstrap": "zaman bloğu",
+   "karşılaştırma": "Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven)",
+   "metrik": "FN",
+   "fark (tam test)": 203.0,
+   "%95 GA alt": 36.95,
+   "%95 GA üst": 369.525,
+   "sonuç": "anlamlı kötüleşme"
+  }
+ ],
+ "hata_turleri": [
+  {
+   "hata": "FP",
+   "tür": "Arka plan",
+   "sayı": 879,
+   "oran_%": 47.1
+  },
+  {
+   "hata": "FP",
+   "tür": "Hatalı konum",
+   "sayı": 430,
+   "oran_%": 23.0
+  },
+  {
+   "hata": "FP",
+   "tür": "Mükerrer tespit",
+   "sayı": 369,
+   "oran_%": 19.8
+  },
+  {
+   "hata": "FP",
+   "tür": "Sınıf karışıklığı",
+   "sayı": 188,
+   "oran_%": 10.1
+  },
+  {
+   "hata": "FN",
+   "tür": "Küçük nesne",
+   "sayı": 2930,
+   "oran_%": 58.2
+  },
+  {
+   "hata": "FN",
+   "tür": "Hatalı konum",
+   "sayı": 1095,
+   "oran_%": 21.8
+  },
+  {
+   "hata": "FN",
+   "tür": "Örtülme / kalabalık",
+   "sayı": 516,
+   "oran_%": 10.3
+  },
+  {
+   "hata": "FN",
+   "tür": "Diğer",
+   "sayı": 229,
+   "oran_%": 4.5
+  },
+  {
+   "hata": "FN",
+   "tür": "Sınıf karışıklığı",
+   "sayı": 163,
+   "oran_%": 3.2
+  },
+  {
+   "hata": "FN",
+   "tür": "Görüntü kenarında kesik",
+   "sayı": 100,
+   "oran_%": 2.0
+  }
+ ],
+ "fn_sinif_tur": {
+  "Diğer": {
+   "biker": 5,
+   "car": 110,
+   "pedestrian": 14,
+   "trafficLight": 30,
+   "truck": 70
+  },
+  "Görüntü kenarında kesik": {
+   "biker": 1,
+   "car": 16,
+   "pedestrian": 3,
+   "trafficLight": 71,
+   "truck": 9
+  },
+  "Hatalı konum": {
+   "biker": 13,
+   "car": 720,
+   "pedestrian": 125,
+   "trafficLight": 228,
+   "truck": 9
+  },
+  "Küçük nesne": {
+   "biker": 90,
+   "car": 1715,
+   "pedestrian": 529,
+   "trafficLight": 496,
+   "truck": 100
+  },
+  "Sınıf karışıklığı": {
+   "biker": 8,
+   "car": 51,
+   "pedestrian": 47,
+   "trafficLight": 0,
+   "truck": 57
+  },
+  "Örtülme / kalabalık": {
+   "biker": 11,
+   "car": 329,
+   "pedestrian": 40,
+   "trafficLight": 49,
+   "truck": 87
+  }
+ },
+ "ornek_sayisi": 40,
+ "fuzyon_duzeltilen_bozulan": [
+  {
+   "füzyon": "Füzyon: NMS",
+   "karşılaştırılan": "RT-DETR-L (tek)",
+   "düzeltilen": 595,
+   "bozulan": 56,
+   "net kazanç (nesne)": 539,
+   "düzeltilen küçük": 448,
+   "net_car": 333,
+   "net_truck": 51,
+   "net_pedestrian": 57,
+   "net_biker": 6,
+   "net_trafficLight": 92
+  },
+  {
+   "füzyon": "Füzyon: NMS",
+   "karşılaştırılan": "YOLOv8s (tek)",
+   "düzeltilen": 933,
+   "bozulan": 576,
+   "net kazanç (nesne)": 357,
+   "düzeltilen küçük": 560,
+   "net_car": 130,
+   "net_truck": 32,
+   "net_pedestrian": 49,
+   "net_biker": 38,
+   "net_trafficLight": 108
+  },
+  {
+   "füzyon": "Füzyon: EnYuksekGuven",
+   "karşılaştırılan": "RT-DETR-L (tek)",
+   "düzeltilen": 223,
+   "bozulan": 6,
+   "net kazanç (nesne)": 217,
+   "düzeltilen küçük": 168,
+   "net_car": 106,
+   "net_truck": 32,
+   "net_pedestrian": 13,
+   "net_biker": 0,
+   "net_trafficLight": 66
+  },
+  {
+   "füzyon": "Füzyon: EnYuksekGuven",
+   "karşılaştırılan": "YOLOv8s (tek)",
+   "düzeltilen": 832,
+   "bozulan": 797,
+   "net kazanç (nesne)": 35,
+   "düzeltilen küçük": 490,
+   "net_car": -97,
+   "net_truck": 13,
+   "net_pedestrian": 5,
+   "net_biker": 32,
+   "net_trafficLight": 82
+  },
+  {
+   "füzyon": "Füzyon: WBF",
+   "karşılaştırılan": "RT-DETR-L (tek)",
+   "düzeltilen": 714,
+   "bozulan": 159,
+   "net kazanç (nesne)": 555,
+   "düzeltilen küçük": 524,
+   "net_car": 337,
+   "net_truck": 51,
+   "net_pedestrian": 59,
+   "net_biker": 4,
+   "net_trafficLight": 104
+  },
+  {
+   "füzyon": "Füzyon: WBF",
+   "karşılaştırılan": "YOLOv8s (tek)",
+   "düzeltilen": 868,
+   "bozulan": 495,
+   "net kazanç (nesne)": 373,
+   "düzeltilen küçük": 517,
+   "net_car": 134,
+   "net_truck": 32,
+   "net_pedestrian": 51,
+   "net_biker": 36,
+   "net_trafficLight": 120
+  }
+ ],
+ "sahne": "1478020461697964418_jpg.rf.8851bacdfb028645170d70aecfe974eb.jpg"
+}

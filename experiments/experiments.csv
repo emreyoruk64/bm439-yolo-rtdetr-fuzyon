@@ -1,0 +1,4 @@
+run,rol,model,seed,imgsz,batch,epochs_hedef,epochs_tamamlanan,best_epoch,patience,optimizer,egitim_suresi_saat,parametre_M,agirlik_MB,val_mAP50,val_mAP50-95,val_precision,val_recall,val_inference_ms,gpu,ultralytics,tarih
+yolov8s_s0,temel,yolov8s,0,640,16,30,29,19,10,auto,1.4,11.14,21.5,0.5995,0.3164,0.7045,0.5508,6.22,Tesla T4,8.4.225,2026-12-02 13:14
+rtdetr-l_s0,alternatif,rtdetr-l,0,640,8,30,30,20,10,AdamW,4.51,32.82,63.2,0.658,0.3606,0.7494,0.5983,41.56,Tesla T4,8.4.226,2026-12-03 15:07
+yolov8s_s1,ablation_ayni_mimari,yolov8s,1,640,16,30,25,15,10,auto,1.16,11.14,21.5,0.598,0.3175,0.718,0.5462,6.04,Tesla T4,8.4.226,2026-12-04 12:23

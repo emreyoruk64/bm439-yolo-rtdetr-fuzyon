@@ -1,0 +1,7 @@
+grup,nesne,ikisi de buldu,yalnız YOLO,yalnız RT-DETR,ikisi de kaçırdı,birleşim recall (üst sınır)
+car,9025,6301,435,393,1896,0.79
+truck,521,224,53,22,222,0.574
+pedestrian,1390,480,108,106,696,0.499
+biker,147,26,3,51,67,0.544
+trafficLight,2495,1444,121,179,751,0.699
+TOPLAM,13578,8475,720,751,3632,0.733

@@ -1,0 +1,5 @@
+yöntem,ayrım,kare,en yakın eğitim karesi < 1 sn (%),< 5 sn (%),medyan uzaklık (sn)
+Rastgele kare ayrımı,val,2251,90.6,100.0,0.57
+Rastgele kare ayrımı,test,2199,90.7,100.0,0.57
+Blok ayrımı + tampon (bizim),val,2036,0.0,0.0,55.23
+Blok ayrımı + tampon (bizim),test,2211,0.0,0.2,41.7

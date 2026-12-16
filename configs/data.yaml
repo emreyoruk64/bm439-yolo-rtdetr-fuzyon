@@ -1,0 +1,10 @@
+path: <CLEAN_DIR>
+train: train/images
+val: val/images
+test: test/images
+names:
+  0: car
+  1: truck
+  2: pedestrian
+  3: biker
+  4: trafficLight

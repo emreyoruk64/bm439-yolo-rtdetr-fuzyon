@@ -1,0 +1,5 @@
+grup,nesne,ikisi de buldu,yalnız YOLO,yalnız RT-DETR,ikisi de kaçırdı,birleşim recall (üst sınır)
+küçük,6830,3375,478,438,2539,0.628
+orta,5418,3933,214,289,982,0.819
+büyük,1330,1167,28,24,111,0.917
+TOPLAM,13578,8475,720,751,3632,0.733

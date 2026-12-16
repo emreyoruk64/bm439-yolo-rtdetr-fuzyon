@@ -1,0 +1,12 @@
+# 02_veri_ayrimi.ipynb ayarları
+tekillestirme:
+  tutulan_kopya: A_32hex        # her görüntünün iki kopyasından 32 karakter hex adlı olan
+  mukerrer_kutu_iou: 0.9        # aynı görüntü, aynı sınıf, IoU > 0.9 → tek kutu
+sinif_semasi: 5sinif            # car, truck, pedestrian, biker, trafficLight (7 ışık alt türü birleşik)
+sekans_boslugu_sn: 2.0          # zaman damgasında bundan uzun boşluk → yeni sürüş
+blok_sn: 120                    # sürüşler en fazla 120 sn'lik bloklara bölünür
+en_kisa_blok_sn: 30
+tampon_sn: 5.0                  # farklı ayrıma komşu blok sınırındaki kareler atılır
+oranlar: {train: 0.70, val: 0.15, test: 0.15}
+atama_denemesi: 300             # sınıf dağılımını hedefe en yakın tutan atama seçilir
+tohum: 42

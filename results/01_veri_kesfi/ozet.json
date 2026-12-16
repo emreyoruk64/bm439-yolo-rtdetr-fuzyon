@@ -1,0 +1,44 @@
+{
+  "dataset": "roboflow-gw7yv/self-driving-car/v1",
+  "n_images": 30000,
+  "n_boxes": 195884,
+  "n_null_images": 3522,
+  "resolutions": {
+    "1920x1200": 30000
+  },
+  "rf_split": {
+    "export": 30000
+  },
+  "class_counts": {
+    "biker": 3728,
+    "car": 128798,
+    "pedestrian": 21612,
+    "trafficLight": 5136,
+    "trafficLight-Green": 10930,
+    "trafficLight-GreenLeft": 620,
+    "trafficLight-Red": 13740,
+    "trafficLight-RedLeft": 3502,
+    "trafficLight-Yellow": 544,
+    "trafficLight-YellowLeft": 28,
+    "truck": 7246
+  },
+  "size_640_pct": {
+    "küçük": 57.35,
+    "orta": 35.24,
+    "büyük": 7.41
+  },
+  "tiny_640_pct": 2.72,
+  "duplicate_pairs_iou90": 640,
+  "images_with_duplicates": 620,
+  "timestamp_parsed_pct": 100.0,
+  "gap_median_s": 0.0,
+  "n_sequences_by_gap": {
+    ">1s": 12,
+    ">2s": 12,
+    ">5s": 11,
+    ">10s": 10,
+    ">30s": 10,
+    ">60s": 9
+  },
+  "leakage_rf_split": []
+}

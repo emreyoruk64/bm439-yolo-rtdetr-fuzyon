@@ -1,0 +1,11 @@
+hata,tür,sayı,oran_%,olası neden ve çözüm
+FP,Arka plan,879,47.1,Gerçek yanlış alarm veya etiketlenmemiş nesne (veri setinde bilinen eksik etiket sorunu). Görsel kontrol gerekli.
+FP,Hatalı konum,430,23.0,Nesne bulunmuş ama kutu kaymış; özellikle küçük ve kısmen görünen nesneler. Daha yüksek çözünürlük.
+FP,Mükerrer tespit,369,19.8,"Aynı nesneye iki kutu; füzyonun IoU eşiği yüksek (0,75) olduğu için birleşmeyen çiftler. Füzyon eşiği ayarı."
+FP,Sınıf karışıklığı,188,10.1,"Benzer görünümlü sınıflar (car/truck, pedestrian/biker). Daha fazla örnek veya sınıfa özel eşik."
+FN,Küçük nesne,2930,58.2,"640 px girişte çok az piksel. Daha büyük giriş boyutu, döşeme (tiling) veya küçük nesne başlığı."
+FN,Hatalı konum,1095,21.8,"Tespit var ama IoU < 0,5. Küçük nesnelerde birkaç piksellik kayma IoU'yu düşürür."
+FN,Örtülme / kalabalık,516,10.3,Nesneler üst üste; kalabalık sahnede NMS komşu nesneyi bastırabilir.
+FN,Diğer,229,4.5,"Belirgin bir neden yok; görsel inceleme gerekli (ışık, bulanıklık, alışılmadık görünüm)."
+FN,Sınıf karışıklığı,163,3.2,"Nesne bulunmuş, sınıfı yanlış. Sınıf dengesizliği (biker, truck az örnekli)."
+FN,Görüntü kenarında kesik,100,2.0,Nesnenin yalnızca bir kısmı görünüyor.

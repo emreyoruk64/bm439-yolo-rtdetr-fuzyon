@@ -1,0 +1,125 @@
+{
+  "secim_olcutu": "dogrulama mAP50-95",
+  "en_iyi_strateji": "EnYuksekGuven",
+  "systems": {
+    "YOLOv8s (tek)": {
+      "models": [
+        "yolo"
+      ],
+      "strategy": null,
+      "kw": {},
+      "thr": 0.35
+    },
+    "RT-DETR-L (tek)": {
+      "models": [
+        "rtdetr"
+      ],
+      "strategy": null,
+      "kw": {},
+      "thr": 0.6
+    },
+    "Füzyon: NMS": {
+      "models": [
+        "yolo",
+        "rtdetr"
+      ],
+      "strategy": "NMS",
+      "kw": {
+        "iou_thr": 0.75
+      },
+      "thr": 0.55
+    },
+    "Füzyon: EnYuksekGuven": {
+      "models": [
+        "yolo",
+        "rtdetr"
+      ],
+      "strategy": "EnYuksekGuven",
+      "kw": {
+        "iou_thr": 0.75
+      },
+      "thr": 0.6
+    },
+    "Füzyon: WBF": {
+      "models": [
+        "yolo",
+        "rtdetr"
+      ],
+      "strategy": "WBF",
+      "kw": {
+        "iou_thr": 0.75,
+        "conf_type": "max"
+      },
+      "thr": 0.55
+    },
+    "Ablation: NMS sınıfa duyarsız": {
+      "models": [
+        "yolo",
+        "rtdetr"
+      ],
+      "strategy": "NMS",
+      "kw": {
+        "iou_thr": 0.75,
+        "agnostic": true
+      },
+      "thr": 0.55
+    },
+    "Ablation: EnYuksekGuven sınıfa duyarsız": {
+      "models": [
+        "yolo",
+        "rtdetr"
+      ],
+      "strategy": "EnYuksekGuven",
+      "kw": {
+        "iou_thr": 0.75,
+        "agnostic": true
+      },
+      "thr": 0.6
+    },
+    "Ablation: YOLO+YOLO (EnYuksekGuven)": {
+      "models": [
+        "yolo",
+        "yolo_s1"
+      ],
+      "strategy": "EnYuksekGuven",
+      "kw": {
+        "iou_thr": 0.75
+      },
+      "thr": 0.4
+    },
+    "Ablation: WBF ağırlık YOLO:RT-DETR = 1:2": {
+      "models": [
+        "yolo",
+        "rtdetr"
+      ],
+      "strategy": "WBF",
+      "kw": {
+        "iou_thr": 0.75,
+        "conf_type": "max",
+        "weights": [
+          1,
+          2
+        ]
+      },
+      "thr": 0.55
+    },
+    "YOLOv8s tohum 1 (tek)": {
+      "models": [
+        "yolo_s1"
+      ],
+      "strategy": null,
+      "kw": {},
+      "thr": 0.3
+    }
+  },
+  "CONF_MIN": 0.001,
+  "MODEL_IOU": 0.7,
+  "MAX_DET": 300,
+  "IMGSZ": 640,
+  "runs": {
+    "yolo": "yolov8s_s0",
+    "rtdetr": "rtdetr-l_s0",
+    "yolo_s1": "yolov8s_s1"
+  },
+  "tarih": "2026-12-10 09:42"
+}

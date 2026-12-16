@@ -1,0 +1,12 @@
+class_name,küçük,orta,büyük,kenar<8px_%
+biker,72.6,23.7,3.7,4.5
+car,45.8,44.3,9.8,0.5
+pedestrian,74.8,22.9,2.3,6.9
+trafficLight,90.3,9.7,0.0,4.7
+trafficLight-Green,96.8,3.2,0.0,12.3
+trafficLight-GreenLeft,96.5,3.5,0.0,13.5
+trafficLight-Red,94.7,5.3,0.0,7.4
+trafficLight-RedLeft,98.9,1.1,0.0,5.5
+trafficLight-Yellow,96.3,3.7,0.0,9.9
+trafficLight-YellowLeft,100.0,0.0,0.0,28.6
+truck,21.7,61.2,17.1,0.5

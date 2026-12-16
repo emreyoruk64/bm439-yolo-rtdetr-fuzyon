@@ -1,0 +1,6 @@
+class_new,train,val,test
+car,43391,9025,8625
+truck,2163,521,668
+pedestrian,7739,1390,1259
+biker,1432,147,204
+trafficLight,11750,2495,2329

@@ -1,0 +1,7 @@
+*.pt
+*.pkl
+*.zip
+datasets/
+runs/*/weights/
+__pycache__/
+.ipynb_checkpoints/

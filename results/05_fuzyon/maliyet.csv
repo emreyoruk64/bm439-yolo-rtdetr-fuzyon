@@ -1,0 +1,6 @@
+sistem,parametre_M,agirlik_MB,egitim_saat,gecikme_ms,gecikme_p95_ms,FPS,GPU_bellek_MB,gecikme_paralel_ms,fuzyon_ek_ms
+yolov8s_s0,11.14,21.5,1.4,8.7,9.0,114.8,98.0,,
+rtdetr-l_s0,32.82,63.2,5.89,44.2,54.9,22.6,232.0,,
+Füzyon: NMS,43.96,84.7,7.29,53.5,,18.7,,44.8,0.56
+Füzyon: EnYuksekGuven,43.96,84.7,7.29,55.1,,18.1,,46.4,2.17
+Füzyon: WBF,43.96,84.7,7.29,59.3,,16.9,,50.6,6.35

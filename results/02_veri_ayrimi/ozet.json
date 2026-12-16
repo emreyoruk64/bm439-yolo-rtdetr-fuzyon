@@ -1,0 +1,120 @@
+{
+  "config": {
+    "KEEP_STYLE": "A_32hex",
+    "DUP_BOX_IOU": 0.9,
+    "CLASS_SCHEME": "5sinif",
+    "SEQ_GAP_SEC": 2.0,
+    "BLOCK_SEC": 120,
+    "MIN_BLOCK_SEC": 30,
+    "BUFFER_SEC": 5.0,
+    "SPLIT_RATIO": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "N_TRIALS": 300,
+    "SEED": 42
+  },
+  "class_names": [
+    "car",
+    "truck",
+    "pedestrian",
+    "biker",
+    "trafficLight"
+  ],
+  "images_before_after_dedup": [
+    30000,
+    15000
+  ],
+  "duplicate_boxes_removed": 320,
+  "n_sequences": 12,
+  "n_blocks": 77,
+  "frame_interval_median_s": 0.571,
+  "buffer_dropped": 634,
+  "splits": [
+    {
+      "split": "train",
+      "görüntü": 10119,
+      "etiketsiz görüntü": 1105,
+      "kutu": 66475,
+      "blok": 52,
+      "sürüş": 8,
+      "görüntü_%": 70.4
+    },
+    {
+      "split": "val",
+      "görüntü": 2036,
+      "etiketsiz görüntü": 289,
+      "kutu": 13578,
+      "blok": 12,
+      "sürüş": 4,
+      "görüntü_%": 14.2
+    },
+    {
+      "split": "test",
+      "görüntü": 2211,
+      "etiketsiz görüntü": 346,
+      "kutu": 13085,
+      "blok": 13,
+      "sürüş": 5,
+      "görüntü_%": 15.4
+    }
+  ],
+  "class_counts_by_split": {
+    "train": {
+      "car": 43391,
+      "truck": 2163,
+      "pedestrian": 7739,
+      "biker": 1432,
+      "trafficLight": 11750
+    },
+    "val": {
+      "car": 9025,
+      "truck": 521,
+      "pedestrian": 1390,
+      "biker": 147,
+      "trafficLight": 2495
+    },
+    "test": {
+      "car": 8625,
+      "truck": 668,
+      "pedestrian": 1259,
+      "biker": 204,
+      "trafficLight": 2329
+    }
+  },
+  "leakage": [
+    {
+      "yöntem": "Rastgele kare ayrımı",
+      "ayrım": "val",
+      "kare": 2251,
+      "en yakın eğitim karesi < 1 sn (%)": 90.6,
+      "< 5 sn (%)": 100.0,
+      "medyan uzaklık (sn)": 0.57
+    },
+    {
+      "yöntem": "Rastgele kare ayrımı",
+      "ayrım": "test",
+      "kare": 2199,
+      "en yakın eğitim karesi < 1 sn (%)": 90.7,
+      "< 5 sn (%)": 100.0,
+      "medyan uzaklık (sn)": 0.57
+    },
+    {
+      "yöntem": "Blok ayrımı + tampon (bizim)",
+      "ayrım": "val",
+      "kare": 2036,
+      "en yakın eğitim karesi < 1 sn (%)": 0.0,
+      "< 5 sn (%)": 0.0,
+      "medyan uzaklık (sn)": 55.23
+    },
+    {
+      "yöntem": "Blok ayrımı + tampon (bizim)",
+      "ayrım": "test",
+      "kare": 2211,
+      "en yakın eğitim karesi < 1 sn (%)": 0.0,
+      "< 5 sn (%)": 0.2,
+      "medyan uzaklık (sn)": 41.7
+    }
+  ]
+}

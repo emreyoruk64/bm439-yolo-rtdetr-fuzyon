@@ -1,0 +1,31 @@
+bootstrap,karşılaştırma,metrik,fark (tam test),%95 GA alt,%95 GA üst,sonuç
+görüntü,Füzyon: EnYuksekGuven  −  RT-DETR-L (tek),mAP50,0.0107,0.0076,0.0134,anlamlı iyileşme
+görüntü,Füzyon: EnYuksekGuven  −  RT-DETR-L (tek),mAP50-95,0.008,0.0064,0.0096,anlamlı iyileşme
+görüntü,Füzyon: EnYuksekGuven  −  RT-DETR-L (tek),FN,-217.0,-249.525,-184.475,anlamlı iyileşme
+görüntü,Füzyon: WBF  −  RT-DETR-L (tek),mAP50,-0.0052,-0.0107,0.0004,anlamlı değil
+görüntü,Füzyon: WBF  −  RT-DETR-L (tek),mAP50-95,0.0009,-0.0021,0.0038,anlamlı değil
+görüntü,Füzyon: WBF  −  RT-DETR-L (tek),FN,-555.0,-613.05,-492.475,anlamlı iyileşme
+görüntü,Füzyon: NMS  −  RT-DETR-L (tek),mAP50,-0.005,-0.0097,0.0004,anlamlı değil
+görüntü,Füzyon: NMS  −  RT-DETR-L (tek),mAP50-95,-0.003,-0.0053,-0.0001,anlamlı kötüleşme
+görüntü,Füzyon: NMS  −  RT-DETR-L (tek),FN,-539.0,-596.525,-477.375,anlamlı iyileşme
+görüntü,Füzyon: EnYuksekGuven  −  YOLOv8s (tek),mAP50,0.0804,0.0663,0.0955,anlamlı iyileşme
+görüntü,Füzyon: EnYuksekGuven  −  YOLOv8s (tek),mAP50-95,0.0497,0.0435,0.0573,anlamlı iyileşme
+görüntü,Füzyon: EnYuksekGuven  −  YOLOv8s (tek),FN,-35.0,-112.625,40.625,anlamlı değil
+görüntü,Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven),mAP50,0.0439,0.0313,0.0541,anlamlı iyileşme
+görüntü,Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven),mAP50-95,0.0297,0.0237,0.0353,anlamlı iyileşme
+görüntü,Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven),FN,203.0,127.475,277.525,anlamlı kötüleşme
+zaman bloğu,Füzyon: EnYuksekGuven  −  RT-DETR-L (tek),mAP50,0.0107,0.0027,0.0156,anlamlı iyileşme
+zaman bloğu,Füzyon: EnYuksekGuven  −  RT-DETR-L (tek),mAP50-95,0.008,0.0025,0.0113,anlamlı iyileşme
+zaman bloğu,Füzyon: EnYuksekGuven  −  RT-DETR-L (tek),FN,-217.0,-381.0,-90.475,anlamlı iyileşme
+zaman bloğu,Füzyon: WBF  −  RT-DETR-L (tek),mAP50,-0.0052,-0.0183,0.0089,anlamlı değil
+zaman bloğu,Füzyon: WBF  −  RT-DETR-L (tek),mAP50-95,0.0009,-0.0055,0.0068,anlamlı değil
+zaman bloğu,Füzyon: WBF  −  RT-DETR-L (tek),FN,-555.0,-850.775,-238.95,anlamlı iyileşme
+zaman bloğu,Füzyon: NMS  −  RT-DETR-L (tek),mAP50,-0.005,-0.0176,0.0082,anlamlı değil
+zaman bloğu,Füzyon: NMS  −  RT-DETR-L (tek),mAP50-95,-0.003,-0.0077,0.0017,anlamlı değil
+zaman bloğu,Füzyon: NMS  −  RT-DETR-L (tek),FN,-539.0,-811.25,-237.325,anlamlı iyileşme
+zaman bloğu,Füzyon: EnYuksekGuven  −  YOLOv8s (tek),mAP50,0.0804,0.0562,0.1057,anlamlı iyileşme
+zaman bloğu,Füzyon: EnYuksekGuven  −  YOLOv8s (tek),mAP50-95,0.0497,0.0334,0.064,anlamlı iyileşme
+zaman bloğu,Füzyon: EnYuksekGuven  −  YOLOv8s (tek),FN,-35.0,-192.05,152.525,anlamlı değil
+zaman bloğu,Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven),mAP50,0.0439,0.027,0.0691,anlamlı iyileşme
+zaman bloğu,Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven),mAP50-95,0.0297,0.0202,0.0434,anlamlı iyileşme
+zaman bloğu,Füzyon: EnYuksekGuven  −  Ablation: YOLO+YOLO (EnYuksekGuven),FN,203.0,36.95,369.525,anlamlı kötüleşme
